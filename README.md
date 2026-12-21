@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="header">
+<img src="header.svg" width="100%" alt="header">
 
-<img src="assets/chat.svg" width="100%" alt="chat">
+<img src="chat.svg" width="100%" alt="chat">
 
-<img src="assets/stack.svg" width="100%" alt="stack">
+<img src="stack.svg" width="100%" alt="stack">
 
 ## Projects
 
@@ -27,12 +27,12 @@
 
 <img src="https://leetcard.jacoblin.cool/monikaborra?theme=dark" alt="LeetCode stats">
 
-<img src="assets/achievements.svg" width="100%" alt="achievements">
+<img src="achievements.svg" width="100%" alt="achievements">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ffb020?style=for-the-badge)](https://monika-portfolio-gamma.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/monikaborra/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-f89f1b?style=for-the-badge)](https://leetcode.com/u/monikaborra/)
 
-<img src="assets/footer.svg" width="100%" alt="footer">
+<img src="footer.svg" width="100%" alt="footer">
 
 </div>
